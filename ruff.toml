@@ -1,2 +1,8 @@
 [lint]
 select = ["ALL"]
+ignore = [
+    "T201",   # print w aplikacji konsolowej jest celowy
+    "CPY001", # bez nagłówków o prawach autorskich
+    "D203",   # sprzeczne z D211
+    "D213",   # sprzeczne z D212
+]
